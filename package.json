@@ -1,12 +1,12 @@
 {
   "name": "@acme/their-app",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
-    "build": "next build"
+    "build": "vite build"
   },
   "dependencies": {
-    "next": "^14.1.0",
+    "@tanstack/react-router": "^1.20.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   }
